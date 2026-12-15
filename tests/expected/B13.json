@@ -1,0 +1,142 @@
+{
+  "월 07:59": {
+    "/locations/new-york/": [
+      "Sorry, this location is currently closed"
+    ],
+    "/locations/reykjavik/": [
+      "Sorry, this location is currently closed"
+    ],
+    "/locations/london/": [
+      "This location is currently open"
+    ],
+    "/locations/wellington/": [
+      "Sorry, this location is currently closed"
+    ],
+    "/locations/hofn/": [
+      "Sorry, this location is currently closed"
+    ],
+    "/locations/akranes/": [
+      "Sorry, this location is currently closed"
+    ]
+  },
+  "월 08:00": {
+    "/locations/new-york/": [
+      "This location is currently open"
+    ],
+    "/locations/reykjavik/": [
+      "Sorry, this location is currently closed"
+    ],
+    "/locations/london/": [
+      "This location is currently open"
+    ],
+    "/locations/wellington/": [
+      "This location is currently open"
+    ],
+    "/locations/hofn/": [
+      "Sorry, this location is currently closed"
+    ],
+    "/locations/akranes/": [
+      "Sorry, this location is currently closed"
+    ]
+  },
+  "월 12:00": {
+    "/locations/new-york/": [
+      "This location is currently open"
+    ],
+    "/locations/reykjavik/": [
+      "This location is currently open"
+    ],
+    "/locations/london/": [
+      "This location is currently open"
+    ],
+    "/locations/wellington/": [
+      "This location is currently open"
+    ],
+    "/locations/hofn/": [
+      "This location is currently open"
+    ],
+    "/locations/akranes/": [
+      "This location is currently open"
+    ]
+  },
+  "월 18:00": {
+    "/locations/new-york/": [
+      "This location is currently open"
+    ],
+    "/locations/reykjavik/": [
+      "This location is currently open"
+    ],
+    "/locations/london/": [
+      "This location is currently open"
+    ],
+    "/locations/wellington/": [
+      "This location is currently open"
+    ],
+    "/locations/hofn/": [
+      "This location is currently open"
+    ],
+    "/locations/akranes/": [
+      "This location is currently open"
+    ]
+  },
+  "월 18:01": {
+    "/locations/new-york/": [
+      "Sorry, this location is currently closed"
+    ],
+    "/locations/reykjavik/": [
+      "Sorry, this location is currently closed"
+    ],
+    "/locations/london/": [
+      "This location is currently open"
+    ],
+    "/locations/wellington/": [
+      "Sorry, this location is currently closed"
+    ],
+    "/locations/hofn/": [
+      "Sorry, this location is currently closed"
+    ],
+    "/locations/akranes/": [
+      "Sorry, this location is currently closed"
+    ]
+  },
+  "토 12:00": {
+    "/locations/new-york/": [
+      "Sorry, this location is currently closed"
+    ],
+    "/locations/reykjavik/": [
+      "This location is currently open"
+    ],
+    "/locations/london/": [
+      "This location is currently open"
+    ],
+    "/locations/wellington/": [
+      "This location is currently open"
+    ],
+    "/locations/hofn/": [
+      "This location is currently open"
+    ],
+    "/locations/akranes/": [
+      "This location is currently open"
+    ]
+  },
+  "일 12:00": {
+    "/locations/new-york/": [
+      "Sorry, this location is currently closed"
+    ],
+    "/locations/reykjavik/": [
+      "Sorry, this location is currently closed"
+    ],
+    "/locations/london/": [
+      "This location is currently open"
+    ],
+    "/locations/wellington/": [
+      "Sorry, this location is currently closed"
+    ],
+    "/locations/hofn/": [
+      "Sorry, this location is currently closed"
+    ],
+    "/locations/akranes/": [
+      "Sorry, this location is currently closed"
+    ]
+  }
+}

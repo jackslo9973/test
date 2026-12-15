@@ -1,0 +1,19 @@
+{
+  "/old-breads": {
+    "상태": 301,
+    "이동할 곳": "/old-breads/"
+  },
+  "/old-breads/": {
+    "상태": 301,
+    "이동할 곳": "/breads/"
+  },
+  "/old-blog": {
+    "상태": 301,
+    "이동할 곳": "/old-blog/"
+  },
+  "/old-blog/": {
+    "상태": 302,
+    "이동할 곳": "https://example.com/blog"
+  },
+  "/old-breads/ 따라가면": "Wagtail demo bakery Breads"
+}

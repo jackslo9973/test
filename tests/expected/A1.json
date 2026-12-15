@@ -1,0 +1,355 @@
+{
+  "화면별 머리 링크": {
+    "/": [
+      [
+        "The Wagtail Bakery",
+        "/"
+      ],
+      [
+        "",
+        "#"
+      ],
+      [
+        "Breads",
+        "/breads/"
+      ],
+      [
+        "Locations",
+        "/locations/"
+      ],
+      [
+        "Blog",
+        "/blog/"
+      ],
+      [
+        "Gallery",
+        "/gallery/"
+      ],
+      [
+        "Contact Us",
+        "/contact-us/"
+      ],
+      [
+        "About",
+        "/about/"
+      ]
+    ],
+    "/breads/anpan/": [
+      [
+        "The Wagtail Bakery",
+        "/"
+      ],
+      [
+        "",
+        "#"
+      ],
+      [
+        "Breads",
+        "/breads/"
+      ],
+      [
+        "Locations",
+        "/locations/"
+      ],
+      [
+        "Blog",
+        "/blog/"
+      ],
+      [
+        "Gallery",
+        "/gallery/"
+      ],
+      [
+        "Contact Us",
+        "/contact-us/"
+      ],
+      [
+        "About",
+        "/about/"
+      ],
+      [
+        "Home",
+        "/"
+      ],
+      [
+        "Breads",
+        "/breads/"
+      ]
+    ],
+    "/locations/reykjavik/": [
+      [
+        "The Wagtail Bakery",
+        "/"
+      ],
+      [
+        "",
+        "#"
+      ],
+      [
+        "Breads",
+        "/breads/"
+      ],
+      [
+        "Locations",
+        "/locations/"
+      ],
+      [
+        "Blog",
+        "/blog/"
+      ],
+      [
+        "Gallery",
+        "/gallery/"
+      ],
+      [
+        "Contact Us",
+        "/contact-us/"
+      ],
+      [
+        "About",
+        "/about/"
+      ],
+      [
+        "Home",
+        "/"
+      ],
+      [
+        "Locations",
+        "/locations/"
+      ]
+    ],
+    "/blog/wild-yeast/": [
+      [
+        "The Wagtail Bakery",
+        "/"
+      ],
+      [
+        "",
+        "#"
+      ],
+      [
+        "Breads",
+        "/breads/"
+      ],
+      [
+        "Locations",
+        "/locations/"
+      ],
+      [
+        "Blog",
+        "/blog/"
+      ],
+      [
+        "Gallery",
+        "/gallery/"
+      ],
+      [
+        "Contact Us",
+        "/contact-us/"
+      ],
+      [
+        "About",
+        "/about/"
+      ],
+      [
+        "Home",
+        "/"
+      ],
+      [
+        "Blog",
+        "/blog/"
+      ]
+    ],
+    "/contact-us/": [
+      [
+        "The Wagtail Bakery",
+        "/"
+      ],
+      [
+        "",
+        "#"
+      ],
+      [
+        "Breads",
+        "/breads/"
+      ],
+      [
+        "Locations",
+        "/locations/"
+      ],
+      [
+        "Blog",
+        "/blog/"
+      ],
+      [
+        "Gallery",
+        "/gallery/"
+      ],
+      [
+        "Contact Us",
+        "/contact-us/"
+      ],
+      [
+        "About",
+        "/about/"
+      ],
+      [
+        "Home",
+        "/"
+      ]
+    ],
+    "/search/?q=bread": [
+      [
+        "The Wagtail Bakery",
+        "/"
+      ],
+      [
+        "",
+        "#"
+      ],
+      [
+        "Breads",
+        "/breads/"
+      ],
+      [
+        "Locations",
+        "/locations/"
+      ],
+      [
+        "Blog",
+        "/blog/"
+      ],
+      [
+        "Gallery",
+        "/gallery/"
+      ],
+      [
+        "Contact Us",
+        "/contact-us/"
+      ],
+      [
+        "About",
+        "/about/"
+      ]
+    ],
+    "/gallery/": [
+      [
+        "The Wagtail Bakery",
+        "/"
+      ],
+      [
+        "",
+        "#"
+      ],
+      [
+        "Breads",
+        "/breads/"
+      ],
+      [
+        "Locations",
+        "/locations/"
+      ],
+      [
+        "Blog",
+        "/blog/"
+      ],
+      [
+        "Gallery",
+        "/gallery/"
+      ],
+      [
+        "Contact Us",
+        "/contact-us/"
+      ],
+      [
+        "About",
+        "/about/"
+      ],
+      [
+        "Home",
+        "/"
+      ]
+    ],
+    "/about/": [
+      [
+        "The Wagtail Bakery",
+        "/"
+      ],
+      [
+        "",
+        "#"
+      ],
+      [
+        "Breads",
+        "/breads/"
+      ],
+      [
+        "Locations",
+        "/locations/"
+      ],
+      [
+        "Blog",
+        "/blog/"
+      ],
+      [
+        "Gallery",
+        "/gallery/"
+      ],
+      [
+        "Contact Us",
+        "/contact-us/"
+      ],
+      [
+        "About",
+        "/about/"
+      ],
+      [
+        "Home",
+        "/"
+      ]
+    ]
+  },
+  "머리 링크로 열리는 화면": {
+    "/": [
+      200,
+      "Wagtail demo bakery Home"
+    ],
+    "/breads/": [
+      200,
+      "Wagtail demo bakery Breads"
+    ],
+    "/locations/": [
+      200,
+      "Wagtail demo bakery Locations"
+    ],
+    "/blog/": [
+      200,
+      "Wagtail demo bakery Wagtail Bakeries Blog"
+    ],
+    "/gallery/": [
+      200,
+      "Wagtail demo bakery Gallery"
+    ],
+    "/contact-us/": [
+      200,
+      "Wagtail demo bakery Contact Us"
+    ],
+    "/about/": [
+      200,
+      "Wagtail demo bakery About"
+    ]
+  },
+  "☰ 단추 글": [
+    "Toggle navigation"
+  ],
+  "스크립트와 파일": [
+    [
+      "/static/js/jquery-1.12.4.min.js",
+      true
+    ],
+    [
+      "/static/js/bootstrap.min.js",
+      true
+    ]
+  ]
+}

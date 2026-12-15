@@ -1,0 +1,16 @@
+[
+  {
+    "제목": "Contact message from Wagtail Demo site",
+    "보낸이": "you@example.com",
+    "받는이": [
+      "us@example.com"
+    ],
+    "본문": [
+      "Subject: Order question",
+      "Your Name: Kim Baker",
+      "Your Email: kim@example.com",
+      "Purpose: Question",
+      "Body: Do you sell rye bread on Sundays?"
+    ]
+  }
+]

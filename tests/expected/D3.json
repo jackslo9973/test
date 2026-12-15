@@ -1,0 +1,7 @@
+{
+  "주소": "/documents/1/price-list.txt",
+  "상태": 200,
+  "내용": "Rye 4.50\nAnpan 2.00\n",
+  "내려받기 머리": "attachment; filename=\"price-list.txt\"",
+  "형식": "text/plain"
+}

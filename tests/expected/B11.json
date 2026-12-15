@@ -1,0 +1,134 @@
+{
+  "푸터": {
+    "글": [
+      "Copyright",
+      "The Wagtail Bakery",
+      ", 2019. All rights reserved.",
+      "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+    ],
+    "링크": [
+      [
+        "",
+        "https://github.com/wagtail/wagtail"
+      ],
+      [
+        "",
+        "https://twitter.com/wagtailcms"
+      ],
+      [
+        "",
+        "https://wagtail.org/"
+      ]
+    ]
+  },
+  "브레드크럼(빵 상세)": [
+    [
+      "The Wagtail Bakery",
+      "/"
+    ],
+    [
+      "",
+      "#"
+    ],
+    [
+      "Breads",
+      "/breads/"
+    ],
+    [
+      "Locations",
+      "/locations/"
+    ],
+    [
+      "Blog",
+      "/blog/"
+    ],
+    [
+      "Gallery",
+      "/gallery/"
+    ],
+    [
+      "Contact Us",
+      "/contact-us/"
+    ],
+    [
+      "About",
+      "/about/"
+    ],
+    [
+      "Home",
+      "/"
+    ],
+    [
+      "Breads",
+      "/breads/"
+    ]
+  ],
+  "브레드크럼(블로그 글)": [
+    [
+      "The Wagtail Bakery",
+      "/"
+    ],
+    [
+      "",
+      "#"
+    ],
+    [
+      "Breads",
+      "/breads/"
+    ],
+    [
+      "Locations",
+      "/locations/"
+    ],
+    [
+      "Blog",
+      "/blog/"
+    ],
+    [
+      "Gallery",
+      "/gallery/"
+    ],
+    [
+      "Contact Us",
+      "/contact-us/"
+    ],
+    [
+      "About",
+      "/about/"
+    ],
+    [
+      "Home",
+      "/"
+    ],
+    [
+      "Blog",
+      "/blog/"
+    ]
+  ],
+  "제목과 설명": {
+    "/": [
+      "Wagtail demo bakery Home",
+      ""
+    ],
+    "/breads/": [
+      "Wagtail demo bakery Breads",
+      ""
+    ],
+    "/breads/anpan/": [
+      "Wagtail demo bakery Anpan",
+      ""
+    ],
+    "/locations/reykjavik/": [
+      "Wagtail demo bakery Reykjavik",
+      ""
+    ],
+    "/blog/wild-yeast/": [
+      "Wagtail demo bakery Tracking Wild Yeast",
+      ""
+    ],
+    "/about/": [
+      "Wagtail demo bakery About",
+      ""
+    ]
+  }
+}

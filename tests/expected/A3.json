@@ -1,0 +1,94 @@
+{
+  "목록 항목": [
+    [
+      "Bolani Origin Afghanistan Type Flatbread",
+      "/breads/bolani/"
+    ],
+    [
+      "Black bread Origin Scandinavia Type Rye bread",
+      "/breads/black-bread/"
+    ],
+    [
+      "Bhakri Origin India Pakistan Type Unleavened Flatbread",
+      "/breads/bhakri/"
+    ],
+    [
+      "Bazin Origin Libya Type Unleavened bread",
+      "/breads/bazin/"
+    ],
+    [
+      "Bammy Origin Jamaica Type Flatbread",
+      "/breads/bammy/"
+    ],
+    [
+      "Baguette Origin France Type Yeast bread",
+      "/breads/baguette-french-stick-french-bread/"
+    ],
+    [
+      "Bagel Origin Polish/Ashkenazi Jewish Type Yeast bread",
+      "/breads/bagel/"
+    ],
+    [
+      "Arepa Origin South America (Northern) Type Cornbread",
+      "/breads/arepa/"
+    ],
+    [
+      "Appam Origin India (Kerala) Sri Lanka Type Varies widely",
+      "/breads/appam-hoppers/"
+    ],
+    [
+      "Anpan Origin Japan Type Sweet bun",
+      "/breads/anpan/"
+    ],
+    [
+      "Anadama Origin United States (New England) Type Yeast bread",
+      "/breads/anadama-bread/"
+    ]
+  ],
+  "상세": {
+    "/breads/anadama-bread/": {
+      "Origin": "United States (New England)",
+      "Type": "Yeast bread"
+    },
+    "/breads/anpan/": {
+      "Origin": "Japan",
+      "Type": "Sweet bun"
+    },
+    "/breads/appam-hoppers/": {
+      "Origin": "India (Kerala) Sri Lanka",
+      "Type": "Varies widely"
+    },
+    "/breads/arepa/": {
+      "Origin": "South America (Northern)",
+      "Type": "Cornbread"
+    },
+    "/breads/bagel/": {
+      "Origin": "Polish/Ashkenazi Jewish",
+      "Type": "Yeast bread"
+    },
+    "/breads/baguette-french-stick-french-bread/": {
+      "Origin": "France",
+      "Type": "Yeast bread"
+    },
+    "/breads/bammy/": {
+      "Origin": "Jamaica",
+      "Type": "Flatbread"
+    },
+    "/breads/bazin/": {
+      "Origin": "Libya",
+      "Type": "Unleavened bread"
+    },
+    "/breads/bhakri/": {
+      "Origin": "India Pakistan",
+      "Type": "Unleavened Flatbread"
+    },
+    "/breads/black-bread/": {
+      "Origin": "Scandinavia",
+      "Type": "Rye bread"
+    },
+    "/breads/bolani/": {
+      "Origin": "Afghanistan",
+      "Type": "Flatbread"
+    }
+  }
+}

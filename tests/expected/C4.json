@@ -1,0 +1,14 @@
+{
+  "전": {
+    "chocolate": 2,
+    "circus": 1,
+    "london": 1
+  },
+  "후": {
+    "bread": 2,
+    "chocolate": 2,
+    "circus": 1,
+    "london": 1,
+    "yeast": 1
+  }
+}
